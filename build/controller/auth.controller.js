@@ -1,6 +1,3 @@
-//import { uploadFileToCloud } from './../utils/cloudinary.util';
-// import {Request,Response,NextFunction} from "express";
-// import User from "../models/user.model.js";
 import User from "../models/user.model.js";
 import CustomError from "../utils/customError.util.js";
 import { comparePassword, hashPassword } from "../utils/bcrypt.utils.js";
